@@ -1,0 +1,34 @@
+# Everything you are likely to tweak lives here.
+quality: high          # high | medium | low  (presets below)
+seed: 7
+animation_speed: 1.0   # 1.0 = 24 s film; 1.2 = faster
+fps: 30
+colors:                # linear-ish RGB, 0..1
+  petal_base: [0.62, 0.02, 0.22]
+  petal_mid:  [1.00, 0.30, 0.52]
+  petal_tip:  [1.00, 0.74, 0.82]
+  stem:       [0.46, 0.84, 0.48]
+  leaf:       [0.50, 0.90, 0.52]
+  heart:      [1.00, 0.76, 0.42]
+  background: [0.004, 0.002, 0.006]
+text:
+  height: 0.052        # world-space glyph row height; smaller = more words
+  underlay: 0.36       # brightness of the petal surface behind the words
+flower:
+  scale: 1.0           # overall head size
+  stem_length: 5.2
+  layers:              # inner to outer. angles are degrees from vertical at base / tip
+    - {petals: 5, length: 1.10, width: 0.50, base: 34, tip: -38, lift: 0.14}
+    - {petals: 5, length: 1.42, width: 0.70, base: 48, tip: -14, lift: 0.09}
+    - {petals: 6, length: 1.72, width: 0.86, base: 64, tip: 14,  lift: 0.04}
+    - {petals: 7, length: 2.00, width: 0.94, base: 80, tip: 44,  lift: 0.00}
+    - {petals: 7, length: 2.22, width: 1.08, base: 96, tip: 86,  lift: -0.05}
+effects:
+  bloom: 0.20
+  grain: 0.018
+  dust: 260
+  sway: 1.0
+presets:
+  high:   {width: 1080, height: 1920, samples: 4, density: 1.0,  shadow: 2048}
+  medium: {width: 720,  height: 1280, samples: 4, density: 0.85, shadow: 1024}
+  low:    {width: 540,  height: 960,  samples: 2, density: 0.65, shadow: 512}

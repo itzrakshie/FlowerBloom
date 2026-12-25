@@ -1,0 +1,667 @@
+[
+ {
+  "language": "English",
+  "text": "I love you",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Spanish",
+  "text": "Te quiero",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "French",
+  "text": "Je t’aime",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "German",
+  "text": "Ich liebe dich",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Italian",
+  "text": "Ti amo",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Portuguese",
+  "text": "Eu te amo",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Dutch",
+  "text": "Ik hou van je",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Swedish",
+  "text": "Jag älskar dig",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Danish",
+  "text": "Jeg elsker dig",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Norwegian",
+  "text": "Jeg elsker deg",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Icelandic",
+  "text": "Ég elska þig",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Faroese",
+  "text": "Eg elski teg",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Finnish",
+  "text": "Minä rakastan sinua",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Estonian",
+  "text": "Ma armastan sind",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Latvian",
+  "text": "Es tevi mīlu",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Lithuanian",
+  "text": "Aš tave myliu",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Polish",
+  "text": "Kocham cię",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Czech",
+  "text": "Miluji tě",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Slovak",
+  "text": "Ľúbim ťa",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Slovenian",
+  "text": "Ljubim te",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Croatian",
+  "text": "Volim te",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Serbian",
+  "text": "Волим те",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Macedonian",
+  "text": "Те сакам",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Bulgarian",
+  "text": "Обичам те",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Russian",
+  "text": "Я тебя люблю",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Ukrainian",
+  "text": "Я тебе кохаю",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Belarusian",
+  "text": "Я цябе кахаю",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Romanian",
+  "text": "Te iubesc",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Hungarian",
+  "text": "Szeretlek",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Albanian",
+  "text": "Të dua",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Greek",
+  "text": "Σ’ αγαπώ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Maltese",
+  "text": "Inħobbok",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Welsh",
+  "text": "Rwy’n dy garu di",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Irish",
+  "text": "Tá grá agam duit",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Scottish Gaelic",
+  "text": "Tha gaol agam ort",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Breton",
+  "text": "Da garout a ran",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Basque",
+  "text": "Maite zaitut",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Catalan",
+  "text": "T’estimo",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Galician",
+  "text": "Quérote",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Corsican",
+  "text": "Ti tengu caru",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Occitan",
+  "text": "T’aimi",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Luxembourgish",
+  "text": "Ech hunn dech gär",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "West Frisian",
+  "text": "Ik hâld fan dy",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Swiss German",
+  "text": "Ich liebi di",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Latin",
+  "text": "Te amo",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Esperanto",
+  "text": "Mi amas vin",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Afrikaans",
+  "text": "Ek het jou lief",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Yiddish",
+  "text": "איך האָב דיך ליב",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Hebrew",
+  "text": "אני אוהב אותך",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Arabic",
+  "text": "أحبك",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Persian",
+  "text": "دوستت دارم",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Urdu",
+  "text": "میں تم سے پیار کرتا ہوں",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Pashto",
+  "text": "زه له تا سره مینه لرم",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Kurdish",
+  "text": "Ez hej te dikim",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Uyghur",
+  "text": "مەن سىزنى ياخشى كۆرىمەن",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Turkish",
+  "text": "Seni seviyorum",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Azerbaijani",
+  "text": "Mən səni sevirəm",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Kazakh",
+  "text": "Мен сені жақсы көремін",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Kyrgyz",
+  "text": "Мен сени сүйөм",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Uzbek",
+  "text": "Men seni sevaman",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Turkmen",
+  "text": "Men seni söýýärin",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Tatar",
+  "text": "Мин сине яратам",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Tajik",
+  "text": "Ман туро дӯст медорам",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Mongolian",
+  "text": "Би чамд хайртай",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Armenian",
+  "text": "Ես քեզ սիրում եմ",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Georgian",
+  "text": "მიყვარხარ",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Hindi",
+  "text": "मैं तुमसे प्यार करता हूँ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Kannada",
+  "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Tamil",
+  "text": "நான் உன்னை காதலிக்கிறேன்",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Telugu",
+  "text": "నేను నిన్ను ప్రేమిస్తున్నాను",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Malayalam",
+  "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Marathi",
+  "text": "माझं तुझ्यावर प्रेम आहे",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Gujarati",
+  "text": "હું તને પ્રેમ કરું છું",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Bengali",
+  "text": "আমি তোমাকে ভালোবাসি",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Assamese",
+  "text": "মই তোমাক ভাল পাওঁ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Punjabi",
+  "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Odia",
+  "text": "ମୁଁ ତୁମକୁ ଭଲ ପାଏ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Konkani",
+  "text": "हांव तुजो मोग करतां",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Nepali",
+  "text": "म तिमीलाई माया गर्छु",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Sanskrit",
+  "text": "त्वयि स्निह्यामि",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Sinhala",
+  "text": "මම ඔයාට ආදරෙයි",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Thai",
+  "text": "ฉันรักคุณ",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Lao",
+  "text": "ຂ້ອຍຮັກເຈົ້າ",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Khmer",
+  "text": "ខ្ញុំស្រលាញ់អ្នក",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Burmese",
+  "text": "မင်းကိုချစ်တယ်",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Tibetan",
+  "text": "ང་ཁྱོད་ལ་དགའ།",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Vietnamese",
+  "text": "Anh yêu em",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Mandarin Chinese",
+  "text": "我爱你",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Cantonese",
+  "text": "我鍾意你",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Japanese",
+  "text": "愛してる",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Korean",
+  "text": "사랑해요",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Indonesian",
+  "text": "Aku cinta kamu",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Malay",
+  "text": "Saya sayang awak",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Javanese",
+  "text": "Aku tresna sliramu",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Sundanese",
+  "text": "Abdi bogoh ka anjeun",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Filipino",
+  "text": "Mahal kita",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Cebuano",
+  "text": "Gihigugma tika",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Ilocano",
+  "text": "Ay-ayatenka",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Hmong",
+  "text": "Kuv hlub koj",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Hawaiian",
+  "text": "Aloha wau iā ʻoe",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Samoan",
+  "text": "Ou te alofa ia te oe",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Tongan",
+  "text": "ʻOku ou ʻofa atu",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Maori",
+  "text": "Kei te aroha au ki a koe",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Fijian",
+  "text": "Au domoni iko",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Tahitian",
+  "text": "Ua here vau ia ʻoe",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Tok Pisin",
+  "text": "Mi laikim yu",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Swahili",
+  "text": "Nakupenda",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Amharic",
+  "text": "እወድሻለሁ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Oromo",
+  "text": "Sin jaalladha",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Somali",
+  "text": "Waan ku jeclahay",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Hausa",
+  "text": "Ina son ka",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Yoruba",
+  "text": "Mo nífẹ̀ẹ́ rẹ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Igbo",
+  "text": "A hụrụ m gị n’anya",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Zulu",
+  "text": "Ngiyakuthanda",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Xhosa",
+  "text": "Ndiyakuthanda",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Sesotho",
+  "text": "Kea u rata",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Sepedi",
+  "text": "Ke a go rata",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Tsonga",
+  "text": "Ndza ku rhandza",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Shona",
+  "text": "Ndinokuda",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Chichewa",
+  "text": "Ndimakukondani",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Kinyarwanda",
+  "text": "Ndagukunda",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Lingala",
+  "text": "Nalingi yo",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Wolof",
+  "text": "Dama la nopp",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Twi",
+  "text": "Me dɔ wo",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Ewe",
+  "text": "Melɔ̃ wò",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Malagasy",
+  "text": "Tiako ianao",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Haitian Creole",
+  "text": "Mwen renmen ou",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Guarani",
+  "text": "Rohayhu",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Quechua",
+  "text": "Munakuyki",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Aymara",
+  "text": "Munsmawa",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Navajo",
+  "text": "Ayóó’ánííníshní",
+  "source": "matches Berlitz list"
+ },
+ {
+  "language": "Cherokee",
+  "text": "ᎬᎨᏳᎢ",
+  "source": "not cross-checked"
+ },
+ {
+  "language": "Greenlandic",
+  "text": "Asavakkit",
+  "source": "not cross-checked"
+ }
+]
